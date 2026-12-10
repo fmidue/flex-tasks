@@ -154,6 +154,8 @@ runs:
         ' stack.yaml > stack.yaml.new && mv stack.yaml.new stack.yaml
         echo "system-ghc: true" >>stack.yaml
 
+        cat stack.yaml
+
         export ROOT="$(realpath ../${{ inputs.tasks }})/root"
         export PKG_DB="$ROOT/pkgdb"
 
